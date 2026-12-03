@@ -54,4 +54,4 @@ An 8-bit up/down/load counter (0–255) is controlled by BTNU, BTND, BTNC and CP
 ![Block diagram](screenshots/part3_blockdiagram.png)
 
 **Demo video:**
-[![Demo Video](screenshots/part3_demo_thumbnail.png)](https://github.com/user-attachments/assets/05633525-cf07-4c69-9b43-62d94c90e866)
+[![Demo Video](screenshots/part3_demo_thumbnail.png)](https://github.com/user-attachments/assets/a23e2b72-01b1-4d5c-a66a-c2820af5474d)
