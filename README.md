@@ -33,27 +33,15 @@
 
 A timer pulses `done` every 100,000 clocks (1 ms) to enable a 3-bit counter that drives the Lab 3 seven-segment driver, so digit k displays k. Verified with a self-checking testbench and on the board.
 
-**Simulation screenshot:**
-![Simulation waveform](screenshots/part1_waveform.png)
-
 **Block diagram:**
 ![Block diagram](screenshots/part1_blockdiagram.png)
-
-**Demo video:**
-[![Demo Video](screenshots/part1_demo_thumbnail.png)](PASTE_VIDEO_LINK_HERE)
 
 ## Part 2 – Complete Seven-Segment Driver
 
 A time-multiplexed driver takes eight 6-bit inputs (enable, hex digit, decimal point) and scans all eight digits using one timer, one 3-bit counter, an 8-to-1 mux, a decoder and `hex2sseg`. Verified with a self-checking testbench over three frames and on the board.
 
-**Simulation screenshot:**
-![Simulation waveform](screenshots/part2_waveform.png)
-
 **Block diagram:**
 ![Block diagram](screenshots/part2_blockdiagram.png)
-
-**Demo video:**
-[![Demo Video](screenshots/part2_demo_thumbnail.png)](PASTE_VIDEO_LINK_HERE)
 
 ## Part 3 – Up/Down/Load Counter on the Seven-Segment Display
 
